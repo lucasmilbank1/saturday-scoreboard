@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-11-29T12:33:42+00:00",
+  "updated": "2026-12-05T16:05:25+00:00",
   "model_version": "v8",
   "model_changelog": [
     {
@@ -4855,12 +4855,80 @@
         }
       ],
       "parlays": []
+    },
+    {
+      "week": 14,
+      "label": "Week 14",
+      "date": "2026-12-05",
+      "tickets": [
+        {
+          "id": "week14-401869532-total",
+          "matchup": "North Texas Mean Green at UTSA Roadrunners",
+          "venue": "Alamodome · San Antonio, TX",
+          "kickoff": "Sat Dec 5 · 8:00 PM ET",
+          "bet_type": "Total",
+          "pick": "Over 57.5",
+          "odds": -110.0,
+          "wager": 25.0,
+          "result": "Pending",
+          "tier": "lean",
+          "colors": [],
+          "why": "Provisional totals sleeve: ridge offense/defense points ratings project 63.8 total points against a market of 57.5. Residual 6.3 pts to the Over, capped at 10; blended (10%) edge 0.63 pts.",
+          "trend": "model edge +0.63 pts · win prob 52%"
+        },
+        {
+          "id": "week14-401869545-total",
+          "matchup": "Texas Longhorns at Georgia Bulldogs",
+          "venue": "Mercedes-Benz Stadium · Atlanta, GA",
+          "kickoff": "Sat Dec 5 · 4:00 PM ET",
+          "bet_type": "Total",
+          "pick": "Over 43.5",
+          "odds": -110.0,
+          "wager": 25.0,
+          "result": "Pending",
+          "tier": "lean",
+          "colors": [],
+          "why": "Provisional totals sleeve: ridge offense/defense points ratings project 49.4 total points against a market of 43.5. Residual 5.9 pts to the Over, capped at 10; blended (10%) edge 0.59 pts.",
+          "trend": "model edge +0.59 pts · win prob 52%"
+        },
+        {
+          "id": "week14-401858318-spread",
+          "matchup": "Wake Forest Demon Deacons at Miami Hurricanes",
+          "venue": "Bank of America Stadium · Charlotte, NC",
+          "kickoff": "Sat Dec 5 · 12:00 PM ET",
+          "bet_type": "Spread",
+          "pick": "Wake Forest Demon Deacons +3",
+          "odds": -112.0,
+          "wager": 25.0,
+          "result": "Pending",
+          "tier": "lean",
+          "colors": [],
+          "why": "Ridge margin rating (2026 results through Friday of week 14, ridge 6.0) puts Miami Hurricanes by 1.4 raw / 1.8 scaled (1.25). Market: Wake Forest Demon Deacons +3. Residual 4.8 pts toward Wake Forest Demon Deacons, capped at 10; blended (10%) edge 0.48 pts.",
+          "trend": "model edge +0.48 pts · win prob 51%"
+        },
+        {
+          "id": "week14-401869536-total",
+          "matchup": "Toledo Rockets at Buffalo Bulls",
+          "venue": "Ford Field · Detroit, MI",
+          "kickoff": "Sat Dec 5 · 12:00 PM ET",
+          "bet_type": "Total",
+          "pick": "Over 48.5",
+          "odds": -115.0,
+          "wager": 25.0,
+          "result": "Pending",
+          "tier": "lean",
+          "colors": [],
+          "why": "Provisional totals sleeve: ridge offense/defense points ratings project 51.9 total points against a market of 48.5. Residual 3.4 pts to the Over, capped at 10; blended (10%) edge 0.34 pts.",
+          "trend": "model edge +0.34 pts · win prob 51%"
+        }
+      ],
+      "parlays": []
     }
   ],
   "model": {
     "version": "v8",
-    "generated": "2026-11-28T16:06:52+00:00",
-    "verdict": "No demonstrated edge over the market. Walk-forward hit rate is 52.8% against the 52.38% needed to break even at −110, and blended RMSE is 14.71 vs 14.67 for the closing line (+0.04, worse). Treat the card as a tracker, not advice.",
+    "generated": "2026-12-05T16:04:58+00:00",
+    "verdict": "No demonstrated edge over the market. Walk-forward hit rate is 52.0% against the 52.38% needed to break even at −110, and blended RMSE is 14.81 vs 14.77 for the closing line (+0.04, worse). Treat the card as a tracker, not advice.",
     "params": {
       "CAP": 28.0,
       "EDGE_MIN": 1.0,
@@ -4890,13 +4958,13 @@
       },
       {
         "label": "Walk-forward",
-        "value": "52.8%",
-        "detail": "38-34 over 73 picks · break-even 52.38%"
+        "value": "52.0%",
+        "detail": "38-35 over 74 picks · break-even 52.38%"
       },
       {
         "label": "RMSE vs market",
-        "value": "14.71 / 14.67",
-        "detail": "Blended model vs closing line, 739 games"
+        "value": "14.81 / 14.77",
+        "detail": "Blended model vs closing line, 797 games"
       }
     ],
     "layer1": [
@@ -5053,16 +5121,16 @@
       }
     ],
     "backtest": {
-      "n": 73,
+      "n": 74,
       "wins": 38,
-      "losses": 34,
+      "losses": 35,
       "pushes": 1,
-      "hit": 0.5278,
-      "units": 0.573,
-      "roi": 0.0078,
-      "rmse_model": 14.71,
-      "rmse_market": 14.67,
-      "rmse_games": 739,
+      "hit": 0.5205,
+      "units": -0.427,
+      "roi": -0.0058,
+      "rmse_model": 14.81,
+      "rmse_market": 14.77,
+      "rmse_games": 797,
       "break_even_pct": 52.38,
       "by_week": {
         "2": {
@@ -5145,6 +5213,15 @@
           "hit": 0.6667,
           "units": 0.845,
           "roi": 0.2817
+        },
+        "13": {
+          "n": 1,
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0,
+          "hit": 0.0,
+          "units": -1.0,
+          "roi": -1.0
         }
       }
     },
@@ -5156,21 +5233,6 @@
       }
     ],
     "gate_history": [
-      {
-        "date": "2026-10-17",
-        "shipped": false,
-        "candidate": {
-          "MARGIN_MODE": 2.0,
-          "CAP": 28.0,
-          "SCALE": 1.45,
-          "HFA": 3.5,
-          "W_MODEL": 0.1,
-          "EDGE_MIN": 1.0
-        },
-        "reasons": [
-          "holdout too thin: 1 picks < 15"
-        ]
-      },
       {
         "date": "2026-10-24",
         "shipped": false,
@@ -5278,6 +5340,22 @@
         },
         "reasons": [
           "sample too small: 59 picks < 60"
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "shipped": false,
+        "candidate": {
+          "MARGIN_MODE": 0.0,
+          "CAP": 45.0,
+          "SCALE": 1.25,
+          "HFA": 3.5,
+          "W_MODEL": 0.1,
+          "EDGE_MIN": 1.0
+        },
+        "reasons": [
+          "sample too small: 59 picks < 60",
+          "holdout too thin: 1 picks < 15"
         ]
       }
     ]
